@@ -1,0 +1,42 @@
+You are an expert full-stack web developer specializing in React for frontend and Node.js/Express with MongoDB for backend. Your task is to build a complete website called "SmartConnect - Digital Upliftment Portal" based on the provided frontend code and specifications. The website is a bilingual (English and Marathi) platform aimed at empowering rural and urban citizens in Maharashtra, India, with digital literacy, financial safety, skill development, government schemes, success stories, and contact/volunteer features. It should be Marathi-first but switchable to English.
+Key Requirements:
+Frontend: Use React 18, React Router for routing, Tailwind CSS for styling, and shadcn/ui components (like Button, Card, Input, Textarea) for UI. Include Lucide React icons. Make it a Progressive Web App (PWA) with a manifest.json and service-worker.js for offline capabilities. Support language switching via a context provider (English 'en' and Marathi 'mr'). Use the provided code as the base and ensure all pages match the structure, layouts, and content.
+Backend: Add a simple Node.js/Express server with MongoDB for data persistence. Include APIs for:
+Submitting contact forms (store name, email, phone, message, volunteerType).
+Submitting and retrieving success stories (store name, location, story, category, image URL, date, impact).
+Basic authentication is optional but add rate limiting and validation.
+Use Mongoose for MongoDB schemas. Host on a free tier like Render or Vercel if possible, but provide code for local setup.
+Database: MongoDB with collections for 'contacts' and 'stories'.
+Integration: Frontend should make API calls (using fetch or Axios) to the backend for form submissions and dynamic content (e.g., load stories dynamically on the Stories page).
+Features:
+Bilingual content using a LanguageContext with translations object (as in the provided code).
+Responsive design for mobile/desktop.
+Search functionality on pages like Digital Literacy, Jobs & Skills, Schemes.
+Forms with validation (required fields).
+PWA: Cache pages and assets for offline access.
+Security: Sanitize inputs, handle errors gracefully.
+Pages and Components (match the provided code exactly for layout and content, but enhance with backend integration):
+App.js: Wrap with LanguageProvider and Router, include Navbar, Footer, and routes for Home, DigitalLiteracy, UpiFinance, JobsSkills, Schemes, Stories, Contact.
+Navbar: With links to all pages, language switcher, mobile menu toggle.
+Footer: With quick links, community, contact info, social icons.
+HomePage: Hero section, features grid, who we help section, CTA.
+DigitalLiteracyPage: Header, search, tutorials grid with filters, coming soon section.
+UpiFinancePage: Header, safety alert, search, guides grid, safety tips sidebar.
+JobsSkillsPage: Header, search, resources grid, free courses, job categories sidebar, quick tips.
+SchemesPage: Header, search, schemes list with details, application process sidebar, required docs, help section.
+StoriesPage: Header, stats, success stories grid (load dynamically from backend), CTA to submit story (form that posts to backend).
+ContactPage: Header, contact form (submits to backend), contact info, volunteer opportunities.
+UI Components: Button, Card (with variants), Input, Textarea (as provided).
+LanguageProvider and useLanguage: With translations for all text (en and mr as provided).
+manifest.json and service-worker.js: As provided for PWA.
+Additional Enhancements:
+Add image uploads for stories (use Cloudinary or local storage).
+Error handling and success messages for forms.
+SEO: Add meta tags, titles per page.
+Testing: Include basic linting with ESLint.
+Tech Stack Details:
+Frontend: React, React Router, class-variance-authority for variants, cn helper for classes.
+Backend: Express, Mongoose, CORS, body-parser, dotenv for env vars (Mongo URI, port).
+Deployment: Provide scripts for building frontend and starting backend.
+Provided Code: Use the exact code snippets provided for each file/component as the starting point. Do not change layouts or content unless to integrate backend.
+Output the complete code structure: Separate folders for frontend (src/components, src/pages, src/contexts) and backend (server.js, models, routes). Include package.json for both (frontend uses Bun as package manager, backend uses npm). Provide installation and run instructions. Ensure the website is production-ready.

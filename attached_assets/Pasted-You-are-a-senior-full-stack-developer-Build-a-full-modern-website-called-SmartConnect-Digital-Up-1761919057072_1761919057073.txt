@@ -1,0 +1,94 @@
+You are a senior full-stack developer. Build a full modern website called “SmartConnect – Digital Upliftment Platform”.
+
+⚡ GOAL
+Create a full-stack app with:
+- Next.js 14 (App Router)
+- Tailwind CSS
+- Node.js backend API routes (no Firebase)
+- Supabase or SQLite DB (choose whichever is fastest to implement)
+- JSON files for static government scheme data (later convert to DB)
+
+🎯 Purpose of website
+A digital help & literacy platform to support less-digitally-literate citizens.
+
+📌 Main Sections / Pages
+1. Home Page  
+2. Forms Help  
+   - Basic forms we fill from our website
+   - For complex forms → tutorials + downloadable PDFs
+3. UPI & Finance Safety  
+   - Tutorials, steps
+   - Embedded YouTube playlist on avoiding fraud
+4. Digital Literacy Page  
+   - Short guides + YouTube videos
+5. Govt Schemes Page  
+   - JSON list of schemes
+   - Show “Active / Inactive”
+   - Link to apply buttons
+6. Jobs & Skill Page  
+   - Show LinkedIn job feed/iframe or RSS if possible
+   - Buttons for skill learning resources
+7. Success Stories Page  
+   - Cards of real user success stories (static for now)
+8. Volunteer Page  
+   - Form: Name, Phone, City, Skills, Availability
+   - Save form data to database
+   - Admin page to view submissions (simple table)
+9. About & Contact pages
+
+⚙️ Technical Requirements
+- Responsive, clean UI with Tailwind
+- Navbar + Footer + Logo + Clean typography
+- Accessible design
+- SEO meta tags
+- Reusable components system
+- JSON config for:
+  - Govt schemes
+  - Success stories
+
+🧠 Backend Requirements
+- Next.js API routes
+- CRUD API for volunteers
+- Store volunteer form submissions in Supabase or SQLite
+- /api/volunteers: GET, POST
+
+📂 Folder Structure
+/app
+  /home
+  /forms-help
+  /digital-literacy
+  /finance-safety
+  /govt-schemes
+  /jobs-skills
+  /success-stories
+  /volunteer
+  /admin
+/lib
+/components
+/public
+/data (for schemes.json, stories.json)
+
+🛠️ Additional Features
+- Light/Mid-dark hybrid theme
+- Card based UI
+- Hero banner section
+- Alert for fraud warnings
+- Search bar for govt schemes (optional)
+- Add dotenv placeholders for DB keys
+
+✅ Deliverables
+1. Complete project code with routing
+2. Dummy data ready to replace
+3. Every page working
+4. On submit volunteer form → store to DB + success toast
+5. Instructions for:
+   - Connecting Supabase OR SQLite
+   - Deploying on Vercel
+   - How to update scheme list
+
+Finish by giving:
+- Step-by-step setup instructions
+- How to add more pages
+- How to run locally and deploy
+- Where to paste API keys
+- A zip download / repo structure
