@@ -1,0 +1,197 @@
+Create the page /PAGE_NAME in Next.js App Router under /app/PAGE_NAME/page.jsx with Tailwind + server component.
+Include:
+
+Page title
+
+Breadcrumb
+
+Hero header
+
+Sections with cards, icons, buttons
+
+Responsive grid
+
+Soft shadows, subtle animations, polish
+
+SEO meta tags
+Use modern government service tone.
+Content sections:
+
+✅ Why this page matters
+✅ Action buttons (guides, help, apply)
+✅ Resources section
+✅ FAQs
+✅ Footer CTA
+
+
+Don’t break layout. Use your previous component system.
+
+Replace PAGE_NAME each time:
+
+Page	Prompt Value
+Home	home
+Forms Help	forms-help
+UPI & Finance Safety	finance-safety
+Digital Literacy	digital-literacy
+Govt Schemes	govt-schemes
+Jobs & Skills	jobs-skills
+Success Stories	success-stories
+Volunteer	volunteer
+Admin	admin
+Contact	contact
+✅ Prompt for Govt Schemes JSON
+
+Create /data/schemes.json with fields:
+
+{
+  "schemes": [
+    {
+      "name": "",
+      "department": "",
+      "eligibility": "",
+      "benefit": "",
+      "applyLink": "",
+      "status": "active | inactive",
+      "category": ""
+    }
+  ]
+}
+
+
+Include 10 Maharashtra govt schemes in English + transliterated Marathi.
+
+✅ Prompt for Success Stories JSON
+
+Create /data/stories.json with fields:
+
+[
+  {
+    "name": "",
+    "location": "",
+    "story": "",
+    "category": "",
+    "image": "",
+    "impact": ""
+  }
+]
+
+
+Add 6 empowering digital-upliftment stories (rural + urban).
+
+✅ Volunteer Form Page Prompt
+
+Create /app/volunteer/page.jsx
+
+Name, Phone, City, Skills, Availability, Message fields
+
+Validation + toast
+
+POST /api/volunteers
+
+Card UI + headline + bullet benefits
+
+“Become a Digital Helper” CTA
+
+✅ Admin Dashboard Prompt
+
+Build /app/admin/page.jsx
+
+Table list of volunteers (fetch from /api/volunteers)
+
+Columns: name, phone, city, skills, availability, date
+
+Search bar + filter by city
+
+No auth yet
+
+Download CSV button
+Style simple & clean.
+
+✅ API + DB Prompt
+
+Create /app/api/volunteers/route.js
+Implement:
+
+POST = save volunteer to DB  
+GET = return all volunteers  
+
+
+Use SQLite with Prisma (or Supabase if DB set earlier).
+Volunteer model:
+
+id, name, phone, city, skills, availability, message, createdAt
+
+✅ Global UI Components Prompt
+
+Generate components in /components/ui/:
+
+Button
+
+Input
+
+Card
+
+SectionHeader
+
+Badge (active/inactive)
+
+SearchBar
+
+Add subtle hover motion and gradient borders.
+
+✅ Navbar + Footer Prompt
+
+Improve navbar + footer
+
+Marathi/English toggle
+
+Logo left, menu center, CTA right
+
+Sticky menu
+
+Trust badges & helpline info in footer
+
+✅ PWA & SEO Prompt
+
+Add PWA support:
+
+manifest.json
+
+icons
+
+service worker
+Add meta tags per page:
+
+title
+
+description
+
+keywords
+
+🎯 How to Paste Them
+
+Feed them into Replit in order:
+
+Core layout pages
+
+Data files (schemes + stories)
+
+Volunteer form
+
+API route + DB
+
+Admin dashboard
+
+UI components
+
+Navbar + footer
+
+SEO + PWA
+
+🧠 Tip
+
+After each page:
+
+✅ Generate reusable components
+✅ Don’t overwrite previous files
+✅ Continue in same structure
