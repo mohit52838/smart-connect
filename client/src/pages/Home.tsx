@@ -5,12 +5,10 @@ import InfoPanel from '@/components/InfoPanel';
 import StatsCard from '@/components/StatsCard';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
+import { useLanguage } from '@/contexts/LanguageContext';
 
-interface HomeProps {
-  language: 'en' | 'mr';
-}
-
-export default function Home({ language }: HomeProps) {
+export default function Home() {
+  const { language } = useLanguage();
   const content = {
     en: {
       featuresTitle: 'How We Help You',
