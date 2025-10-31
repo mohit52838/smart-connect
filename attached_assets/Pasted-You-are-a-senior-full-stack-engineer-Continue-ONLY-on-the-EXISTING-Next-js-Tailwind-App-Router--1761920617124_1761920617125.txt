@@ -1,0 +1,149 @@
+You are a senior full-stack engineer.
+Continue ONLY on the EXISTING Next.js + Tailwind + App Router project.
+Don’t rewrite files unless needed.
+Extend the current system to complete the “SmartConnect – Digital Upliftment Platform”.
+
+🔧 Fix / Ensure Core Foundation
+
+Keep App Router
+
+Ensure Tailwind working
+
+Add components/ui/* (Button, Card, Input, Badge, Toast)
+
+Add global layout with Navbar + Footer
+
+Add language toggle (English/Marathi)
+
+Keep light–clean govt portal aesthetic with modern polish
+
+Add framer-motion subtle animations
+
+Maintain SEO & meta tags
+
+📂 Create these pages
+Path	Purpose
+/	Home intro, hero, mission, CTA
+/forms-help	Digital form assistance + PDF links
+/finance-safety	UPI safety + YouTube playlist embed
+/digital-literacy	Short tutorials + video cards
+/govt-schemes	Searchable JSON scheme list
+/jobs-skills	Skill links + job boards
+/success-stories	Show stories from JSON file
+/volunteer	Volunteer form → DB
+/admin	View volunteer submission table
+/contact	Contact & support info
+📁 Also generate
+
+✅ /data/schemes.json
+✅ /data/stories.json
+
+💾 DB + API
+
+Use SQLite with Prisma
+Model:
+
+model Volunteer {
+  id        Int     @id @default(autoincrement())
+  name      String
+  phone     String
+  city      String
+  skills    String
+  availability String
+  message   String?
+  createdAt DateTime @default(now())
+}
+
+
+Create API routes:
+
+Route	Method	Purpose
+/api/volunteers	POST	Save form
+/api/volunteers	GET	View in admin
+🧠 UI Rules
+
+Cards
+
+Soft shadows
+
+Subtle gradients
+
+Hover scale micro-animations
+
+Icons (Lucide)
+
+Breadcrumbs
+
+CTA buttons
+
+Trust badges (Digital India style)
+
+Govt-portal tone, modern style
+
+🧪 Validation
+
+Required fields on forms
+
+Successful toast message
+
+Handle API errors nicely
+
+🏗️ Build each page with sections:
+Hero title + subtitle
+Why this page matters
+Card grid
+Action buttons
+Resources
+FAQ accordion
+Footer CTA block
+
+🌐 Language
+
+Provide content objects for:
+
+en (English)
+mr (Marathi – romanized)
+
+
+Keep keys simple: title, ctaButton, faq, etc.
+
+📦 Finally do:
+
+Fix imports if broken
+
+Ensure file tree correct
+
+Create manifest.json + service worker for PWA
+
+Add basic SEO tags per page
+
+Do NOT delete existing code unless necessary — extend it
+
+When done, reply with:
+
+Updated file tree
+
+Code changes file-by-file
+
+Any manual steps I need to run (e.g. npx prisma migrate dev)
+
+Testing instructions
+
+🎯 Output Format Required
+
+Reply in this format only:
+
+✅ STRUCTURE CREATED
+📂 File tree
+
+✅ FRONTEND UPDATED
+(code blocks by file)
+
+✅ BACKEND / API DONE
+(code blocks)
+
+✅ DATA FILES
+(JSON output)
+
+✅ COMMANDS TO RUN
+(prisma + dev setup)
