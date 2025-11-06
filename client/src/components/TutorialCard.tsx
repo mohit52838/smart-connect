@@ -74,12 +74,21 @@ export default function TutorialCard({
         {duration && (
           <span className="text-xs text-muted-foreground">{duration}</span>
         )}
-        {videoUrl && (
-          <Button size="sm" variant="outline" className="gap-2">
-            <Play className="size-4" />
-            {difficultyLabels[language].watch}
-          </Button>
-        )}
+       {videoUrl && (
+  <Button 
+    size="sm" 
+    variant="outline" 
+    className="gap-2"
+    onClick={(e) => {
+      e.stopPropagation(); // stops card click event
+      window.open(videoUrl, "_blank");
+    }}
+  >
+    <Play className="size-4" />
+    {difficultyLabels[language].watch}
+  </Button>
+)}
+
       </div>
     </Card>
   );

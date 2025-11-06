@@ -22,72 +22,72 @@ export default function DigitalLiteracy() {
           title: 'Getting Started with Smartphone',
           description: 'Learn the basics of using a smartphone - making calls, sending messages, and using apps',
           difficulty: 'beginner' as const,
-          duration: '15 min',
+          duration: '9 min',
           category: 'Basics',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/1JZG9x_VOwA?si=RPbu0ImtlUVobcTB'
         },
         {
           icon: Wifi,
           title: 'Connecting to Wi-Fi and Mobile Data',
           description: 'Understand how to connect to internet using Wi-Fi and mobile data safely',
           difficulty: 'beginner' as const,
-          duration: '10 min',
+          duration: '6 min',
           category: 'Internet',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/kxLcwIMYmr0?si=26UJskgld3NriN97'
         },
         {
           icon: Mail,
           title: 'Creating and Using Email',
           description: 'Set up your first email account and learn to send and receive emails',
           difficulty: 'beginner' as const,
-          duration: '20 min',
+          duration: '12 min',
           category: 'Communication',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/CtRgwJaW2N4?si=bk0M99nnqzj6R1Lu'
         },
         {
           icon: Lock,
           title: 'Password Security Basics',
           description: 'Create strong passwords and keep your accounts secure',
           difficulty: 'intermediate' as const,
-          duration: '12 min',
+          duration: '3 min',
           category: 'Security',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/4Osmmur_3yU?si=qF_S1mJOvnsG7sLq'
         },
         {
           icon: Video,
           title: 'Video Calling with WhatsApp',
           description: 'Connect with family and friends through video calls',
           difficulty: 'beginner' as const,
-          duration: '15 min',
+          duration: '4 min',
           category: 'Communication',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/GG9qTZCThtc?si=-xx2ks7LWCd062eP'
         },
         {
           icon: ShoppingCart,
           title: 'Safe Online Shopping',
           description: 'Learn how to shop online safely and avoid scams',
           difficulty: 'intermediate' as const,
-          duration: '25 min',
+          duration: '3 min',
           category: 'Shopping',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/KAbp_ajsCco?si=4KZbNcysKYKs2k_7'
         },
         {
           icon: FileText,
           title: 'Downloading and Filling Forms',
           description: 'Download government forms and fill them digitally',
           difficulty: 'intermediate' as const,
-          duration: '18 min',
+          duration: '2 min',
           category: 'Basics',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/UYQaux4IWh8?si=t6OOIPWIxd6gJWbO'
         },
         {
           icon: Monitor,
           title: 'Using Government Portals',
           description: 'Navigate government websites and access services online',
           difficulty: 'advanced' as const,
-          duration: '30 min',
+          duration: '3 min',
           category: 'Internet',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/D4B6VH6sJ4E?si=hTLjyV6lu0I_cJwz'
         }
       ]
     },
@@ -102,72 +102,72 @@ export default function DigitalLiteracy() {
           title: 'स्मार्टफोन सुरू करणे',
           description: 'स्मार्टफोन वापरण्याची मूलभूत माहिती - कॉल करणे, मेसेज पाठवणे आणि अॅप्स वापरणे',
           difficulty: 'beginner' as const,
-          duration: '15 मिनिटे',
+          duration: '14 मिनिटे',
           category: 'मूलभूत',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/0spySgHG8A4?si=bAtlWPrRrRIKGgtN'
         },
         {
           icon: Wifi,
           title: 'वाय-फाय आणि मोबाइल डेटा कनेक्ट करणे',
           description: 'वाय-फाय आणि मोबाइल डेटा वापरून इंटरनेटशी सुरक्षितपणे कसे कनेक्ट करावे ते समजून घ्या',
           difficulty: 'beginner' as const,
-          duration: '10 मिनिटे',
+          duration: '7 मिनिटे',
           category: 'इंटरनेट',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/1xkH-skFzWc?si=UQMPninDLQZDUCYz'
         },
         {
           icon: Mail,
           title: 'ईमेल तयार करणे आणि वापरणे',
           description: 'तुमचे पहिले ईमेल खाते सेट करा आणि ईमेल पाठवणे आणि प्राप्त करणे शिका',
           difficulty: 'beginner' as const,
-          duration: '20 मिनिटे',
+          duration: '5 मिनिटे',
           category: 'संवाद',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/Ssd1WqqfHyw?si=HICmPpFy8SZV93WO'
         },
         {
           icon: Lock,
           title: 'पासवर्ड सुरक्षा मूलभूत',
           description: 'मजबूत पासवर्ड तयार करा आणि तुमची खाती सुरक्षित ठेवा',
           difficulty: 'intermediate' as const,
-          duration: '12 मिनिटे',
+          duration: '10 मिनिटे',
           category: 'सुरक्षा',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/cZnEAOnFgEA?si=SUNTbKt45Hy4L-CU'
         },
         {
           icon: Video,
           title: 'व्हॉट्सअॅपवर व्हिडिओ कॉलिंग',
           description: 'कुटुंब आणि मित्रांशी व्हिडिओ कॉलद्वारे संपर्क साधा',
           difficulty: 'beginner' as const,
-          duration: '15 मिनिटे',
+          duration: '2 मिनिटे',
           category: 'संवाद',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/D3QNhPX2S5Y?si=mkOVdg-AQtcS1FwG'
         },
         {
           icon: ShoppingCart,
           title: 'सुरक्षित ऑनलाइन खरेदी',
           description: 'ऑनलाइन सुरक्षितपणे खरेदी कशी करावी आणि फसवणूक कशी टाळावी ते शिका',
           difficulty: 'intermediate' as const,
-          duration: '25 मिनिटे',
+          duration: '3 मिनिटे',
           category: 'खरेदी',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/Oy_pdnDuhpw?si=jcI3-H_uZ9M0hBSm'
         },
         {
           icon: FileText,
           title: 'फॉर्म डाउनलोड आणि भरणे',
           description: 'सरकारी फॉर्म डाउनलोड करा आणि ते डिजिटली भरा',
           difficulty: 'intermediate' as const,
-          duration: '18 मिनिटे',
+          duration: '10 मिनिटे',
           category: 'मूलभूत',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/yXwY7UeO0nY?si=ZSyELUi4Cu5rLJdg'
         },
         {
           icon: Monitor,
           title: 'सरकारी पोर्टल वापरणे',
           description: 'सरकारी वेबसाइट्स नेव्हिगेट करा आणि ऑनलाइन सेवांमध्ये प्रवेश मिळवा',
           difficulty: 'advanced' as const,
-          duration: '30 मिनिटे',
+          duration: '8 मिनिटे',
           category: 'इंटरनेट',
-          videoUrl: 'https://youtube.com'
+          videoUrl: 'https://youtu.be/uP1CqDL0OaM?si=KZ4_GzO7LBiueN4w'
         }
       ]
     }
@@ -225,7 +225,7 @@ export default function DigitalLiteracy() {
               <TutorialCard
                 {...tutorial}
                 language={language}
-                onClick={() => console.log('Open tutorial:', tutorial.title)}
+                onClick={() => window.open(tutorial.videoUrl, "_blank")}
               />
             </div>
           ))}
