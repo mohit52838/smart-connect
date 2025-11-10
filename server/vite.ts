@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createServer as createViteServer, createLogger } from "vite";
 import { type Server } from "http";
-import viteConfig from "../vite.config";
+import viteConfigModule from "../vite.config";
 import { nanoid } from "nanoid";
 
 const viteLogger = createLogger();
@@ -26,20 +26,27 @@ export async function setupVite(app: Express, server: Server) {
     allowedHosts: true as const,
   };
 
+  // Get the vite config (it's async)
+  const config = typeof viteConfigModule === 'function' ? await viteConfigModule() : await viteConfigModule;
+  
   const vite = await createViteServer({
-    ...viteConfig,
+    ...config,
     configFile: false,
     customLogger: {
       ...viteLogger,
       error: (msg, options) => {
+        // Log Vite errors/warnings without exiting, to keep dev server alive
         viteLogger.error(msg, options);
-        process.exit(1);
       },
     },
     server: serverOptions,
     appType: "custom",
   });
 
+  // Serve static files from client/public BEFORE vite middleware
+  app.use(express.static(path.resolve(import.meta.dirname, "..", "client", "public")));
+  
+  // Use vite middleware to handle all client requests
   app.use(vite.middlewares);
   app.use("*", async (req, res, next) => {
     const url = req.originalUrl;

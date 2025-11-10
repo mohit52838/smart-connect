@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { useLanguage } from '@/contexts/LanguageContext';
-import type { Volunteer } from '@shared/schema';
+import type { Volunteer } from '@/lib/schema';
 
 export default function Admin() {
   const { language } = useLanguage();

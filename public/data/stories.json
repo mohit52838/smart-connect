@@ -7,50 +7,5 @@
     "category": "Digital Payments",
     "image": null,
     "impact": "Saved ₹15,000 in travel costs and broker fees in the first year. Now teaches other women in her village about digital payments."
-  },
-  {
-    "id": "2",
-    "name": "Arjun Kamble",
-    "location": "Pune, Maharashtra",
-    "story": "A 24-year-old graduate who learned web development skills through free courses linked on SmartConnect. He completed a 6-month online certification and secured a remote job with a Bangalore-based startup.",
-    "category": "Skill Development",
-    "image": null,
-    "impact": "Went from unemployment to earning ₹35,000/month. Now mentors 10 other youth in his community about online job opportunities."
-  },
-  {
-    "id": "3",
-    "name": "Savita Deshmukh",
-    "location": "Nashik District, Maharashtra",
-    "story": "A widow who received help applying for the Widow Pension Scheme through SmartConnect volunteer assistance. She was unaware of her eligibility and the application process seemed too complex.",
-    "category": "Government Schemes",
-    "image": null,
-    "impact": "Now receives ₹600/month pension. Also enrolled her granddaughter in a scholarship program through the portal."
-  },
-  {
-    "id": "4",
-    "name": "Mahesh Pawar",
-    "location": "Ahmednagar, Maharashtra",
-    "story": "A 45-year-old auto-rickshaw driver who avoided a ₹50,000 fraud attempt after learning about common UPI scams through SmartConnect's finance safety tutorials. He recognized the fake customer care call immediately.",
-    "category": "Financial Safety",
-    "image": null,
-    "impact": "Protected his life savings. Now actively shares fraud prevention tips with his fellow auto drivers at the stand."
-  },
-  {
-    "id": "5",
-    "name": "Priya Shinde",
-    "location": "Mumbai, Maharashtra",
-    "story": "A 32-year-old homemaker who started her own tailoring business after learning about Mudra loans through SmartConnect. She applied online with volunteer support and received ₹2 lakh loan to buy sewing machines.",
-    "category": "Business & Entrepreneurship",
-    "image": null,
-    "impact": "Built a successful business with 5 employees. Monthly income increased from ₹8,000 to ₹45,000."
-  },
-  {
-    "id": "6",
-    "name": "Ganesh Bhosale",
-    "location": "Kolhapur District, Maharashtra",
-    "story": "A 67-year-old senior citizen who learned to video call his children abroad using smartphone tutorials on SmartConnect. He also now books his own medical appointments online and orders medicines through apps.",
-    "category": "Digital Literacy",
-    "image": null,
-    "impact": "Improved quality of life and independence. Reduced dependency on others for basic digital tasks. Regular video calls with family abroad."
   }
 ]

@@ -70,16 +70,52 @@ app.use((req, res, next) => {
   // Other ports are firewalled. Default to 5000 if not specified.
   // this serves both the API and the client.
   // It is the only port that is not firewalled.
-  const port = parseInt(process.env.PORT || '5000', 10);
+  const basePort = parseInt(process.env.PORT || '5000', 10);
+  const maxAttempts = 10;
 
-  // `reusePort` is not supported on all platforms (notably Windows).
-  // Only set it when the platform supports it to avoid ENOTSUP errors.
-  const listenOptions: any = { port, host: "0.0.0.0" };
-  if (process.platform !== "win32") {
-    listenOptions.reusePort = true;
-  }
+  const tryListen = (attemptPort: number, attempt: number) => {
+    // `reusePort` is not supported on all platforms (notably Windows).
+    // Only set it when the platform supports it to avoid ENOTSUP errors.
+    const listenOptions: any = { port: attemptPort, host: "0.0.0.0" };
+    if (process.platform !== "win32") {
+      listenOptions.reusePort = true;
+    }
 
-  server.listen(listenOptions, () => {
-    log(`serving on port ${port}`);
-  });
+    const onError = (err: any) => {
+      if (err && err.code === "EADDRINUSE" && attempt < maxAttempts) {
+        const nextPort = attemptPort + 1;
+        log(`port ${attemptPort} in use, retrying on ${nextPort}...`);
+        server.removeListener("error", onError);
+        server.removeListener("listening", onListening);
+        // Try the next port
+        tryListen(nextPort, attempt + 1);
+      } else {
+        throw err;
+      }
+    };
+
+    const onListening = async () => {
+      server.removeListener("error", onError);
+      log(`serving on port ${attemptPort}`);
+      // Open browser automatically in development
+      if (app.get("env") === "development") {
+        try {
+          const { default: open } = await import("open");
+          setTimeout(() => {
+            open(`http://localhost:${attemptPort}`).catch(() => {
+              // Ignore errors if browser can't be opened
+            });
+          }, 1000);
+        } catch (_err) {
+          // Ignore if open package is not available
+        }
+      }
+    };
+
+    server.once("error", onError);
+    server.once("listening", onListening);
+    server.listen(listenOptions);
+  };
+
+  tryListen(basePort, 0);
 })();
